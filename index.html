@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godhead Group of Companies</title>
+  <style>
+    :root {
+      --blue: #0b4f8a;
+      --blue-dark: #073258;
+      --green: #16803c;
+      --black: #11161c;
+      --white: #ffffff;
+      --light: #f4f7fa;
+      --muted: #55606e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--black);
+      background-color: var(--light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--black) 0%, var(--blue-dark) 55%, var(--blue) 100%);
+      color: var(--white);
+      padding: 1.25rem 1.25rem 3.5rem;
+    }
+
+    nav {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      color: var(--white);
+      text-decoration: none;
+      opacity: 0.9;
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    .hero {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--green);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 5vw, 2.8rem);
+      line-height: 1.18;
+      margin-bottom: 1rem;
+      max-width: 720px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #dce7f2;
+      max-width: 620px;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--green);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.75rem 1.4rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+    .btn:hover {
+      background-color: #126a31;
+    }
+
+    main {
+      max-width: 960px;
+      margin: -1.75rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .card {
+      background-color: var(--white);
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 16px rgba(17, 22, 28, 0.07);
+      border-top: 4px solid var(--blue);
+    }
+
+    .card.accent {
+      border-top-color: var(--green);
+    }
+
+    .card h2,
+    .card h3 {
+      margin-bottom: 0.6rem;
+      color: var(--black);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .section {
+      background-color: var(--white);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      box-shadow: 0 4px 16px rgba(17, 22, 28, 0.06);
+      margin-bottom: 1.75rem;
+    }
+
+    .section h2 {
+      color: var(--blue-dark);
+      margin-bottom: 0.75rem;
+      font-size: 1.45rem;
+    }
+
+    .section p {
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+
+    .contact-box {
+      background-color: var(--black);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    .contact-box h2 {
+      margin-bottom: 0.6rem;
+      font-size: 1.5rem;
+    }
+
+    .contact-box p {
+      color: #cbd5e1;
+      max-width: 560px;
+      margin: 0 auto 1.25rem;
+    }
+
+    .email-link {
+      display: inline-block;
+      background-color: var(--blue);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.75rem 1.4rem;
+      border-radius: 6px;
+    }
+
+    .email-link:hover {
+      background-color: #0e63ad;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2.5rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">Godhead Group of Companies</div>
+      <div class="nav-links">
+        <a href="#focus">Focus</a>
+        <a href="#ventures">Ventures</a>
+        <a href="#partners">Partners</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <span class="badge">Official Hub</span>
+      <h1>Building practical businesses designed for lasting growth.</h1>
+      <p>
+        Godhead Group of Companies is the official hub for our commercial initiatives,
+        upcoming ventures, and strategic partnerships.
+      </p>
+      <a class="btn" href="#partners">Partner With Us</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="focus" class="grid">
+      <article class="card">
+        <h3>Commercial Focus</h3>
+        <p>
+          Developing sustainable, locally grounded businesses built on clear execution,
+          customer value, and steady reinvestment.
+        </p>
+      </article>
+
+      <article class="card accent">
+        <h3>Operations</h3>
+        <p>
+          Turning disciplined planning into measurable results, stronger supply chains,
+          and reliable day-to-day execution.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Partnerships</h3>
+        <p>
+          Collaborating with serious entrepreneurs, suppliers, and service providers to
+          expand reach and unlock shared commercial opportunities.
+        </p>
+      </article>
+    </section>
+
+    <section id="ventures" class="section">
+      <h2>Featured Initiative: Sunday &amp; Co.</h2>
+      <p>
+        One of our flagship commercial concepts is <strong>Sunday &amp; Co.</strong>, a
+        planned pool and refreshment venue focused on quality hospitality, welcoming spaces,
+        and disciplined business execution.
+      </p>
+      <p>
+        Additional ventures, project milestones, and official updates will be published
+        right here as operations expand.
+      </p>
+    </section>
+
+    <section id="partners" class="contact-box">
+      <h2>Business Inquiries &amp; Partnerships</h2>
+      <p>
+        Interested in collaborating, sponsoring an initiative, or discussing a commercial
+        opportunity with Godhead Group of Companies? Reach out directly.
+      </p>
+      <a class="email-link" href="mailto:barshell.daniel@gmail.com?subject=Business%20Inquiry%20-%20Godhead%20Group%20of%20Companies">
+        barshell.daniel@gmail.com
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; Godhead Group of Companies. All rights reserved.
+  </footer>
+</body>
+</html>
